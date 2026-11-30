@@ -160,6 +160,18 @@ body {
     color: var(--primary-orange);
 }
 
+.services h2.guides-heading {
+    margin-top: 48px;
+    margin-bottom: 16px;
+}
+
+.guides-intro {
+    color: var(--text-muted);
+    max-width: 740px;
+    margin: 0 auto 32px auto;
+    text-align: center;
+}
+
 .steps-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
