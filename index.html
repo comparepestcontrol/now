@@ -11,12 +11,50 @@
     <meta property="og:url" content="https://www.comparepestcontrol.shop/">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .header-call { text-align: right; max-width: 22rem; }
+        .header-call .cta-ivr { margin: 8px 0 0; font-size: 0.8rem; font-weight: 400; color: #555555; line-height: 1.4; }
+        .cta-ivr { font-weight: 400; font-size: 0.95rem; color: #555555; margin: 12px auto 0; max-width: 36em; line-height: 1.45; }
+        .article-cta .cta-ivr { font-weight: 400; color: #555555; }
+        .cta-banner .cta-ivr { color: #ffffff; font-size: 0.95rem; margin-top: 16px; }
+        @media (max-width: 768px) {
+            .header-call { max-width: 100%; text-align: left; }
+        }
+    </style>
+    <style>
+        .guides-intro { margin: 0 0 1.25rem; max-width: 42em; }
+        .pest-tabs { margin: 0 0 2rem; }
+        .pest-tablist { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+        .pest-tablist [role="tab"] {
+            appearance: none; -webkit-appearance: none;
+            font: inherit; cursor: pointer;
+            background: #f4f4f4; color: #222;
+            border: 1px solid #cfcfcf; border-radius: 6px;
+            padding: 0.65rem 1rem; min-height: 44px;
+            line-height: 1.2;
+        }
+        .pest-tablist [role="tab"][aria-selected="true"] {
+            background: #1f4d3a; color: #fff; border-color: #1f4d3a;
+        }
+        .pest-tablist [role="tab"]:focus-visible {
+            outline: 3px solid #1f4d3a; outline-offset: 2px;
+        }
+        .pest-tabpanel .services-grid { margin: 0; }
+        .pest-tabs.js-tabs-ready .pest-tabpanel[hidden] { display: none; }
+        @media (max-width: 768px) {
+            .pest-tablist { gap: 0.4rem; }
+            .pest-tablist [role="tab"] { flex: 1 1 auto; text-align: center; }
+        }
+    </style>
 </head>
 <body>
     <header class="site-header">
         <div class="container header-container">
             <div class="logo"><a href="/">Compare Pest Control</a></div>
-            <a href="tel:+18446093439" class="nav-phone">Call: 844-609-3439</a>
+            <div class="header-call">
+                <a href="tel:+18446093439" class="nav-phone">Call: 844-609-3439</a>
+                <p class="cta-ivr">You'll hear a quick automated question first (like your ZIP code) - stay on the line to be connected to a local pest pro.</p>
+            </div>
         </div>
     </header>
     <section class="hero">
@@ -25,8 +63,9 @@
             <h1>Compare Pest Control Services In Town</h1>
             <p>We help U.S. homeowners connect with independent local pest control providers for common household pests, so you can discuss your situation and choose a company that fits your needs and budget.</p>
             <div class="cta-box">
-                <span class="cta-label">Speak directly with a specialist:</span>
+                <span class="cta-label">Call to compare local providers:</span>
                 <a href="tel:+18446093439" class="btn btn-large">Call to compare: 844-609-3439</a>
+                <p class="cta-ivr">You'll hear a quick automated question first (like your ZIP code) - stay on the line to be connected to a local pest pro.</p>
             </div>
         </div>
     </section>
@@ -37,7 +76,7 @@
                 <div class="step-card">
                     <div class="step-number">1</div>
                     <h3>Call Us Today</h3>
-                    <p>Dial our number to connect with a representative and share your pest control needs.</p>
+                    <p>Dial our number. You'll hear a quick automated question first, such as your ZIP code. Stay on the line to be connected and share your pest control needs.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">2</div>
@@ -68,89 +107,136 @@
                 <a class="service-item" href="/moths.html">Pantry moths</a>
             </div>
             <h2 class="guides-heading">Guides for Common Pest Questions</h2>
-            <p class="guides-intro">Practical steps for high-intent questions, from apartment roaches to termite swarmers. Each guide explains what you can do yourself and when to call a local provider.</p>
-            <div class="services-grid">
-                <a class="service-item" href="/roaches-in-apartment.html">Roaches in an apartment</a>
-                <a class="service-item" href="/mice-in-walls.html">Mice in the walls</a>
-                <a class="service-item" href="/when-to-call-an-exterminator.html">When to call an exterminator</a>
-                <a class="service-item" href="/carpenter-ants-vs-termites.html">Carpenter ants vs termites</a>
-                <a class="service-item" href="/termite-inspection.html">Termite inspection</a>
-                <a class="service-item" href="/mouse-droppings.html">Mouse droppings</a>
-                <a class="service-item" href="/cockroach-treatment-cost.html">Cockroach treatment cost</a>
-                <a class="service-item" href="/german-cockroaches.html">German cockroaches</a>
-                <a class="service-item" href="/flying-ants-or-termites.html">Flying ants or termites</a>
-                <a class="service-item" href="/carpenter-ants.html">Carpenter ants</a>
-                <a class="service-item" href="/ants-in-bathroom.html">Ants in the bathroom</a>
-                <a class="service-item" href="/termites-in-houston.html">Termites in Houston</a>
-                <a class="service-item" href="/cockroaches-in-orlando.html">Cockroaches in Orlando</a>
-                <a class="service-item" href="/termites-in-atlanta.html">Termites in Atlanta</a>
-                <a class="service-item" href="/spiders-in-phoenix.html">Spiders in Phoenix</a>
-                <a class="service-item" href="/mice-in-attic.html">Mice in the attic</a>
-                <a class="service-item" href="/fire-ants-in-dallas.html">Fire ants in Dallas</a>
-                <a class="service-item" href="/crickets-in-basement.html">Crickets in the basement</a>
-                <a class="service-item" href="/clothes-moths.html">Clothes moths</a>
-                <a class="service-item" href="/centipedes-in-bathroom.html">Centipedes in the bathroom</a>
-                <a class="service-item" href="/bed-bugs-in-new-york.html">Bed bugs in New York</a>
-                <a class="service-item" href="/bed-bugs-in-chicago.html">Bed bugs in Chicago</a>
-                <a class="service-item" href="/bed-bugs-in-los-angeles.html">Bed bugs in Los Angeles</a>
-                <a class="service-item" href="/rats-in-new-york.html">Rats in New York</a>
-                <a class="service-item" href="/mice-in-chicago.html">Mice in Chicago</a>
-                <a class="service-item" href="/mice-in-boston.html">Mice in Boston</a>
-                <a class="service-item" href="/cockroaches-in-houston.html">Cockroaches in Houston</a>
-                <a class="service-item" href="/cockroaches-in-miami.html">Cockroaches in Miami</a>
-                <a class="service-item" href="/termites-in-miami.html">Termites in Miami</a>
-                <a class="service-item" href="/termites-in-new-orleans.html">Termites in New Orleans</a>
-                <a class="service-item" href="/rats-in-chicago.html">Rats in Chicago</a>
-                <a class="service-item" href="/rats-in-philadelphia.html">Rats in Philadelphia</a>
-                <a class="service-item" href="/mice-in-new-york.html">Mice in New York</a>
-                <a class="service-item" href="/cockroaches-in-new-york.html">Cockroaches in New York</a>
-                <a class="service-item" href="/cockroaches-in-atlanta.html">Cockroaches in Atlanta</a>
-                <a class="service-item" href="/cockroaches-in-dallas.html">Cockroaches in Dallas</a>
-                <a class="service-item" href="/bed-bugs-in-philadelphia.html">Bed bugs in Philadelphia</a>
-                <a class="service-item" href="/bed-bugs-in-houston.html">Bed bugs in Houston</a>
-                <a class="service-item" href="/termites-in-phoenix.html">Termites in Phoenix</a>
-                <a class="service-item" href="/termites-in-tampa.html">Termites in Tampa</a>
-                <a class="service-item" href="/rats-in-los-angeles.html">Rats in Los Angeles</a>
-                <a class="service-item" href="/rats-in-boston.html">Rats in Boston</a>
-                <a class="service-item" href="/mice-in-philadelphia.html">Mice in Philadelphia</a>
-                <a class="service-item" href="/mice-in-denver.html">Mice in Denver</a>
-                <a class="service-item" href="/cockroaches-in-phoenix.html">Cockroaches in Phoenix</a>
-                <a class="service-item" href="/cockroaches-in-las-vegas.html">Cockroaches in Las Vegas</a>
-                <a class="service-item" href="/bed-bugs-in-atlanta.html">Bed bugs in Atlanta</a>
-                <a class="service-item" href="/bed-bugs-in-dallas.html">Bed bugs in Dallas</a>
-                <a class="service-item" href="/termites-in-san-antonio.html">Termites in San Antonio</a>
-                <a class="service-item" href="/termites-in-dallas.html">Termites in Dallas</a>
-                <a class="service-item" href="/rats-in-washington-dc.html">Rats in Washington, DC</a>
-                <a class="service-item" href="/rats-in-baltimore.html">Rats in Baltimore</a>
-                <a class="service-item" href="/mice-in-los-angeles.html">Mice in Los Angeles</a>
-                <a class="service-item" href="/mice-in-seattle.html">Mice in Seattle</a>
-                <a class="service-item" href="/cockroaches-in-chicago.html">Cockroaches in Chicago</a>
-                <a class="service-item" href="/cockroaches-in-philadelphia.html">Cockroaches in Philadelphia</a>
-                <a class="service-item" href="/bed-bugs-in-washington-dc.html">Bed bugs in Washington, DC</a>
-                <a class="service-item" href="/bed-bugs-in-boston.html">Bed bugs in Boston</a>
-                <a class="service-item" href="/termites-in-orlando.html">Termites in Orlando</a>
-                <a class="service-item" href="/termites-in-los-angeles.html">Termites in Los Angeles</a>
-                <a class="service-item" href="/termites-in-austin.html">Termites in Austin</a>
-                <a class="service-item" href="/termites-in-charlotte.html">Termites in Charlotte</a>
-                <a class="service-item" href="/termites-in-jacksonville.html">Termites in Jacksonville</a>
-                <a class="service-item" href="/termites-in-nashville.html">Termites in Nashville</a>
-                <a class="service-item" href="/termites-in-san-diego.html">Termites in San Diego</a>
-                <a class="service-item" href="/rats-in-detroit.html">Rats in Detroit</a>
-                <a class="service-item" href="/rats-in-st-louis.html">Rats in St. Louis</a>
-                <a class="service-item" href="/mice-in-columbus.html">Mice in Columbus</a>
-                <a class="service-item" href="/mice-in-indianapolis.html">Mice in Indianapolis</a>
-                <a class="service-item" href="/mice-in-kansas-city.html">Mice in Kansas City</a>
-                <a class="service-item" href="/cockroaches-in-san-antonio.html">Cockroaches in San Antonio</a>
-                <a class="service-item" href="/cockroaches-in-new-orleans.html">Cockroaches in New Orleans</a>
-                <a class="service-item" href="/cockroaches-in-memphis.html">Cockroaches in Memphis</a>
-                <a class="service-item" href="/cockroaches-in-raleigh.html">Cockroaches in Raleigh</a>
-                <a class="service-item" href="/bed-bugs-in-austin.html">Bed bugs in Austin</a>
-                <a class="service-item" href="/bed-bugs-in-baltimore.html">Bed bugs in Baltimore</a>
-                <a class="service-item" href="/bed-bugs-in-charlotte.html">Bed bugs in Charlotte</a>
-                <a class="service-item" href="/ants-in-sacramento.html">Ants in Sacramento</a>
-                <a class="service-item" href="/mice-in-minneapolis.html">Mice in Minneapolis</a>
-                <a class="service-item" href="/mice-in-pittsburgh.html">Mice in Pittsburgh</a>
+            <p class="guides-intro">Browse city pages and guides by pest type. Each guide explains what you can do yourself and when to call a local provider.</p>
+        <div class="pest-tabs">
+            <div class="pest-tablist" role="tablist" aria-label="Guides by pest type">
+                <button type="button" role="tab" id="pest-tab-termites" aria-controls="pest-panel-termites" aria-selected="true" tabindex="0">Termites</button>
+                <button type="button" role="tab" id="pest-tab-rats" aria-controls="pest-panel-rats" aria-selected="false" tabindex="-1">Rats</button>
+                <button type="button" role="tab" id="pest-tab-mice" aria-controls="pest-panel-mice" aria-selected="false" tabindex="-1">Mice</button>
+                <button type="button" role="tab" id="pest-tab-cockroaches" aria-controls="pest-panel-cockroaches" aria-selected="false" tabindex="-1">Cockroaches</button>
+                <button type="button" role="tab" id="pest-tab-bed-bugs" aria-controls="pest-panel-bed-bugs" aria-selected="false" tabindex="-1">Bed Bugs</button>
+                <button type="button" role="tab" id="pest-tab-ants" aria-controls="pest-panel-ants" aria-selected="false" tabindex="-1">Ants</button>
+                <button type="button" role="tab" id="pest-tab-other" aria-controls="pest-panel-other" aria-selected="false" tabindex="-1">Other</button>
             </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-termites" aria-labelledby="pest-tab-termites">
+                <div class="services-grid">
+                    <a class="service-item" href="/carpenter-ants-vs-termites.html">Carpenter ants vs termites</a>
+                    <a class="service-item" href="/termite-inspection.html">Termite inspection</a>
+                    <a class="service-item" href="/flying-ants-or-termites.html">Flying ants or termites</a>
+                    <a class="service-item" href="/termites-in-houston.html">Termites in Houston</a>
+                    <a class="service-item" href="/termites-in-atlanta.html">Termites in Atlanta</a>
+                    <a class="service-item" href="/termites-in-miami.html">Termites in Miami</a>
+                    <a class="service-item" href="/termites-in-new-orleans.html">Termites in New Orleans</a>
+                    <a class="service-item" href="/termites-in-phoenix.html">Termites in Phoenix</a>
+                    <a class="service-item" href="/termites-in-tampa.html">Termites in Tampa</a>
+                    <a class="service-item" href="/termites-in-san-antonio.html">Termites in San Antonio</a>
+                    <a class="service-item" href="/termites-in-dallas.html">Termites in Dallas</a>
+                    <a class="service-item" href="/termites-in-orlando.html">Termites in Orlando</a>
+                    <a class="service-item" href="/termites-in-los-angeles.html">Termites in Los Angeles</a>
+                    <a class="service-item" href="/termites-in-austin.html">Termites in Austin</a>
+                    <a class="service-item" href="/termites-in-charlotte.html">Termites in Charlotte</a>
+                    <a class="service-item" href="/termites-in-jacksonville.html">Termites in Jacksonville</a>
+                    <a class="service-item" href="/termites-in-nashville.html">Termites in Nashville</a>
+                    <a class="service-item" href="/termites-in-san-diego.html">Termites in San Diego</a>
+                    <a class="service-item" href="/termites-in-memphis.html">Termites in Memphis</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-rats" aria-labelledby="pest-tab-rats">
+                <div class="services-grid">
+                    <a class="service-item" href="/rats-in-new-york.html">Rats in New York</a>
+                    <a class="service-item" href="/rats-in-chicago.html">Rats in Chicago</a>
+                    <a class="service-item" href="/rats-in-philadelphia.html">Rats in Philadelphia</a>
+                    <a class="service-item" href="/rats-in-los-angeles.html">Rats in Los Angeles</a>
+                    <a class="service-item" href="/rats-in-boston.html">Rats in Boston</a>
+                    <a class="service-item" href="/rats-in-washington-dc.html">Rats in Washington, DC</a>
+                    <a class="service-item" href="/rats-in-baltimore.html">Rats in Baltimore</a>
+                    <a class="service-item" href="/rats-in-detroit.html">Rats in Detroit</a>
+                    <a class="service-item" href="/rats-in-st-louis.html">Rats in St. Louis</a>
+                    <a class="service-item" href="/rats-in-brooklyn.html">Rats in Brooklyn</a>
+                    <a class="service-item" href="/rats-in-queens.html">Rats in Queens</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-mice" aria-labelledby="pest-tab-mice">
+                <div class="services-grid">
+                    <a class="service-item" href="/mice-in-walls.html">Mice in the walls</a>
+                    <a class="service-item" href="/mouse-droppings.html">Mouse droppings</a>
+                    <a class="service-item" href="/mice-in-attic.html">Mice in the attic</a>
+                    <a class="service-item" href="/mice-in-chicago.html">Mice in Chicago</a>
+                    <a class="service-item" href="/mice-in-boston.html">Mice in Boston</a>
+                    <a class="service-item" href="/mice-in-new-york.html">Mice in New York</a>
+                    <a class="service-item" href="/mice-in-philadelphia.html">Mice in Philadelphia</a>
+                    <a class="service-item" href="/mice-in-denver.html">Mice in Denver</a>
+                    <a class="service-item" href="/mice-in-los-angeles.html">Mice in Los Angeles</a>
+                    <a class="service-item" href="/mice-in-seattle.html">Mice in Seattle</a>
+                    <a class="service-item" href="/mice-in-columbus.html">Mice in Columbus</a>
+                    <a class="service-item" href="/mice-in-indianapolis.html">Mice in Indianapolis</a>
+                    <a class="service-item" href="/mice-in-kansas-city.html">Mice in Kansas City</a>
+                    <a class="service-item" href="/mice-in-minneapolis.html">Mice in Minneapolis</a>
+                    <a class="service-item" href="/mice-in-pittsburgh.html">Mice in Pittsburgh</a>
+                    <a class="service-item" href="/mice-in-portland.html">Mice in Portland</a>
+                    <a class="service-item" href="/mice-in-cleveland.html">Mice in Cleveland</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-cockroaches" aria-labelledby="pest-tab-cockroaches">
+                <div class="services-grid">
+                    <a class="service-item" href="/roaches-in-apartment.html">Roaches in an apartment</a>
+                    <a class="service-item" href="/cockroach-treatment-cost.html">Cockroach treatment cost</a>
+                    <a class="service-item" href="/german-cockroaches.html">German cockroaches</a>
+                    <a class="service-item" href="/cockroaches-in-orlando.html">Cockroaches in Orlando</a>
+                    <a class="service-item" href="/cockroaches-in-houston.html">Cockroaches in Houston</a>
+                    <a class="service-item" href="/cockroaches-in-miami.html">Cockroaches in Miami</a>
+                    <a class="service-item" href="/cockroaches-in-new-york.html">Cockroaches in New York</a>
+                    <a class="service-item" href="/cockroaches-in-atlanta.html">Cockroaches in Atlanta</a>
+                    <a class="service-item" href="/cockroaches-in-dallas.html">Cockroaches in Dallas</a>
+                    <a class="service-item" href="/cockroaches-in-phoenix.html">Cockroaches in Phoenix</a>
+                    <a class="service-item" href="/cockroaches-in-las-vegas.html">Cockroaches in Las Vegas</a>
+                    <a class="service-item" href="/cockroaches-in-chicago.html">Cockroaches in Chicago</a>
+                    <a class="service-item" href="/cockroaches-in-philadelphia.html">Cockroaches in Philadelphia</a>
+                    <a class="service-item" href="/cockroaches-in-san-antonio.html">Cockroaches in San Antonio</a>
+                    <a class="service-item" href="/cockroaches-in-new-orleans.html">Cockroaches in New Orleans</a>
+                    <a class="service-item" href="/cockroaches-in-memphis.html">Cockroaches in Memphis</a>
+                    <a class="service-item" href="/cockroaches-in-raleigh.html">Cockroaches in Raleigh</a>
+                    <a class="service-item" href="/cockroaches-in-austin.html">Cockroaches in Austin</a>
+                    <a class="service-item" href="/cockroaches-in-los-angeles.html">Cockroaches in Los Angeles</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-bed-bugs" aria-labelledby="pest-tab-bed-bugs">
+                <div class="services-grid">
+                    <a class="service-item" href="/bed-bugs-in-new-york.html">Bed bugs in New York</a>
+                    <a class="service-item" href="/bed-bugs-in-chicago.html">Bed bugs in Chicago</a>
+                    <a class="service-item" href="/bed-bugs-in-los-angeles.html">Bed bugs in Los Angeles</a>
+                    <a class="service-item" href="/bed-bugs-in-philadelphia.html">Bed bugs in Philadelphia</a>
+                    <a class="service-item" href="/bed-bugs-in-houston.html">Bed bugs in Houston</a>
+                    <a class="service-item" href="/bed-bugs-in-atlanta.html">Bed bugs in Atlanta</a>
+                    <a class="service-item" href="/bed-bugs-in-dallas.html">Bed bugs in Dallas</a>
+                    <a class="service-item" href="/bed-bugs-in-washington-dc.html">Bed bugs in Washington, DC</a>
+                    <a class="service-item" href="/bed-bugs-in-boston.html">Bed bugs in Boston</a>
+                    <a class="service-item" href="/bed-bugs-in-austin.html">Bed bugs in Austin</a>
+                    <a class="service-item" href="/bed-bugs-in-baltimore.html">Bed bugs in Baltimore</a>
+                    <a class="service-item" href="/bed-bugs-in-charlotte.html">Bed bugs in Charlotte</a>
+                    <a class="service-item" href="/bed-bugs-in-miami.html">Bed bugs in Miami</a>
+                    <a class="service-item" href="/bed-bugs-in-phoenix.html">Bed bugs in Phoenix</a>
+                    <a class="service-item" href="/bed-bugs-in-orlando.html">Bed bugs in Orlando</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-ants" aria-labelledby="pest-tab-ants">
+                <div class="services-grid">
+                    <a class="service-item" href="/carpenter-ants.html">Carpenter ants</a>
+                    <a class="service-item" href="/ants-in-bathroom.html">Ants in the bathroom</a>
+                    <a class="service-item" href="/fire-ants-in-dallas.html">Fire ants in Dallas</a>
+                    <a class="service-item" href="/ants-in-sacramento.html">Ants in Sacramento</a>
+                </div>
+            </div>
+            <div class="pest-tabpanel" role="tabpanel" id="pest-panel-other" aria-labelledby="pest-tab-other">
+                <div class="services-grid">
+                    <a class="service-item" href="/when-to-call-an-exterminator.html">When to call an exterminator</a>
+                    <a class="service-item" href="/spiders-in-phoenix.html">Spiders in Phoenix</a>
+                    <a class="service-item" href="/crickets-in-basement.html">Crickets in the basement</a>
+                    <a class="service-item" href="/clothes-moths.html">Clothes moths</a>
+                    <a class="service-item" href="/centipedes-in-bathroom.html">Centipedes in the bathroom</a>
+                </div>
+            </div>
+        </div>
         </div>
     </section>
     <section class="cta-banner">
@@ -158,6 +244,7 @@
             <h2>Ready to talk with a local pest control provider?</h2>
             <p>Call our team now to compare local options and get connected.</p>
             <a href="tel:+18446093439" class="btn btn-secondary">Call now: 844-609-3439</a>
+            <p class="cta-ivr">You'll hear a quick automated question first (like your ZIP code) - stay on the line to be connected to a local pest pro.</p>
         </div>
     </section>
     <footer class="site-footer">
@@ -166,5 +253,48 @@
             <p class="disclaimer">This site is a free referral service connecting you with independent local pest control providers. We are not a pest control company. Calls may be recorded.</p>
         </div>
     </footer>
+    <script>
+    (function () {
+        var root = document.querySelector(".pest-tabs");
+        if (!root) return;
+        var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+        var panels = Array.prototype.slice.call(root.querySelectorAll('[role="tabpanel"]'));
+        if (!tabs.length) return;
+        root.classList.add("js-tabs-ready");
+        function selectTab(next, focus) {
+            tabs.forEach(function (tab, i) {
+                var on = tab === next;
+                tab.setAttribute("aria-selected", on ? "true" : "false");
+                tab.tabIndex = on ? 0 : -1;
+                if (panels[i]) {
+                    if (on) panels[i].removeAttribute("hidden");
+                    else panels[i].setAttribute("hidden", "");
+                }
+            });
+            if (focus) next.focus();
+        }
+        tabs.forEach(function (tab, i) {
+            tab.addEventListener("click", function () { selectTab(tab, false); });
+            tab.addEventListener("keydown", function (e) {
+                var idx = tabs.indexOf(tab);
+                var next = null;
+                if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+                    next = tabs[(idx + 1) % tabs.length];
+                } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+                    next = tabs[(idx - 1 + tabs.length) % tabs.length];
+                } else if (e.key === "Home") {
+                    next = tabs[0];
+                } else if (e.key === "End") {
+                    next = tabs[tabs.length - 1];
+                }
+                if (next) {
+                    e.preventDefault();
+                    selectTab(next, true);
+                }
+            });
+        });
+        selectTab(tabs[0], false);
+    })();
+    </script>
 </body>
 </html>
