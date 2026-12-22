@@ -405,6 +405,75 @@ body {
     background: #ffece0;
 }
 
+.article table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+}
+
+.article th,
+.article td {
+    border: 1px solid var(--border-color);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+    color: var(--text-muted);
+}
+
+.article th {
+    background: var(--light-orange-bg);
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.article caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+@media (max-width: 768px) {
+    .article table,
+    .article thead,
+    .article tbody,
+    .article th,
+    .article td,
+    .article tr {
+        display: block;
+    }
+
+    .article thead {
+        display: none;
+    }
+
+    .article tr {
+        margin-bottom: 12px;
+        border: 1px solid var(--border-color);
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    .article td {
+        border: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .article td:last-child {
+        border-bottom: none;
+    }
+
+    .article td::before {
+        content: attr(data-label);
+        display: block;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 4px;
+    }
+}
+
 .services-grid a.service-item {
     text-decoration: none;
     display: block;
