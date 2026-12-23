@@ -252,6 +252,55 @@ body {
     margin-bottom: 25px;
 }
 
+/* Call CTA hours + IVR / ZIP-code expectation */
+.header-call {
+    text-align: right;
+    max-width: 22rem;
+}
+
+.cta-hours {
+    font-size: 0.95rem;
+    margin: 10px auto 0;
+    color: #333333;
+}
+
+.header-call .cta-hours {
+    font-size: 0.8rem;
+    margin: 4px 0 0;
+}
+
+.cta-banner .cta-hours {
+    color: #ffffff;
+}
+
+.cta-ivr {
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: #555555;
+    margin: 12px auto 0;
+    max-width: 36em;
+    line-height: 1.45;
+}
+
+.header-call .cta-ivr {
+    margin: 8px 0 0;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #555555;
+    line-height: 1.4;
+}
+
+.article-cta .cta-ivr {
+    font-weight: 400;
+    color: #555555;
+}
+
+.cta-banner .cta-ivr {
+    color: #ffffff;
+    font-size: 0.95rem;
+    margin-top: 16px;
+}
+
 /* Footer */
 .site-footer {
     background-color: #1a1a1a;
@@ -498,30 +547,59 @@ body {
     display: none;
 }
 
+.mobile-call-bar-main,
+.mobile-call-bar-note {
+    display: block;
+    max-width: 100%;
+}
+
+.mobile-call-bar-note {
+    font-weight: 600;
+    font-size: 0.7rem;
+    line-height: 1.25;
+}
+
 @media (max-width: 768px) {
     body.has-mobile-call-bar {
-        padding-bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
+        padding-bottom: calc(5.9rem + env(safe-area-inset-bottom, 0px));
     }
 
     .mobile-call-bar {
         display: flex;
+        flex-direction: column;
         align-items: center;
         justify-content: center;
+        gap: 0.12rem;
         position: fixed;
         left: 0;
         right: 0;
         bottom: 0;
         z-index: 1000;
-        min-height: 3.25rem;
-        padding: 0.55rem 0.7rem calc(0.55rem + env(safe-area-inset-bottom, 0px));
+        min-height: 3.55rem;
+        padding: 0.48rem 0.65rem calc(0.48rem + env(safe-area-inset-bottom, 0px));
         background-color: var(--primary-orange);
         color: var(--white);
         text-decoration: none;
         font-weight: 800;
         font-size: 0.82rem;
-        line-height: 1.25;
+        line-height: 1.2;
         text-align: center;
         box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.18);
+    }
+
+    .mobile-call-bar:not(:has(.mobile-call-bar-note)) {
+        font-size: 0.74rem;
+        padding-left: 0.45rem;
+        padding-right: 0.45rem;
+    }
+
+    .mobile-call-bar:not(:has(.mobile-call-bar-note))::after {
+        content: "Enter your ZIP at the prompt";
+        display: block;
+        font-weight: 600;
+        font-size: 0.7rem;
+        line-height: 1.25;
+        max-width: 100%;
     }
 
     .mobile-call-bar:focus-visible {
@@ -563,11 +641,17 @@ body {
 
     .header-container .header-call {
         text-align: center;
+        max-width: 100%;
     }
 
     .header-call .cta-ivr,
-    .cta-box .cta-ivr {
-        display: none;
+    .cta-box .cta-ivr,
+    .article-cta .cta-ivr {
+        display: block;
+        font-size: 0.78rem;
+        line-height: 1.35;
+        margin-top: 8px;
+        max-width: 100%;
     }
 
     .article {
